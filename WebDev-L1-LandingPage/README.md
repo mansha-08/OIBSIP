@@ -16,6 +16,6 @@ This project is a static landing page created as part of Task 1. The aim was to 
 - Responsive layout for different screen sizes.
 - Flexbox/Grid for proper alignment and spacing.
 
-#Credits 
+## Credits 
 - Inspired by a Youtube Tutorial from Web Design Mastery
 - Learnt basic layout and styling concepts from it and tried to implement them in my own way with few changes and modifications.
